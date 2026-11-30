@@ -1,0 +1,43 @@
+{
+  "records": [
+    {
+      "path": "F:\\Decomp Recomp Projects\\Wrath Unleashed Project\\WrathUnleashedPC\\diagnostics",
+      "files": 51493,
+      "bytes": 909446256280.0,
+      "removed": true
+    },
+    {
+      "path": "F:\\Decomp Recomp Projects\\Wrath Unleashed Project\\WrathUnleashedPC\\build",
+      "files": 470,
+      "bytes": 225125231.0,
+      "removed": true
+    },
+    {
+      "path": "F:\\Decomp Recomp Projects\\Wrath Unleashed Project\\WrathUnleashedPC\\tools\\__pycache__",
+      "files": 5,
+      "bytes": 61437.0,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\steve\\Documents\\Wrath Unleashed\\Logs",
+      "files": 2,
+      "bytes": 3049538.0,
+      "removed": true
+    },
+    {
+      "path": "F:\\Decomp Recomp Projects\\Wrath Unleashed Project\\Wrath Unleashed\\Logs",
+      "files": 0,
+      "bytes": null,
+      "removed": true
+    },
+    {
+      "path": "F:\\Decomp Recomp Projects\\Wrath Unleashed Project\\WrathUnleashedPC\\xbox_kernel.log",
+      "files": 1,
+      "bytes": 16648.0,
+      "removed": true
+    }
+  ],
+  "logical_bytes": 909674509134.0,
+  "f_drive_free_before": 574709972992,
+  "f_drive_free_after": 608842280960
+}

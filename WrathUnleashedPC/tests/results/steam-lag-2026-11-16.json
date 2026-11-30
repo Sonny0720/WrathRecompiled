@@ -1,0 +1,345 @@
+{
+  "recordings": [
+    "E:/OBS Recordings/2026-11-16 21-29-45.mp4",
+    "E:/OBS Recordings/2026-11-16 21-32-04.mp4"
+  ],
+  "first_clip_sampled_fps": [
+    27,
+    20,
+    20,
+    32,
+    24,
+    28,
+    35,
+    26,
+    37,
+    33,
+    23,
+    26,
+    36,
+    34
+  ],
+  "log_startup_rtt_ms": [
+    109,
+    94,
+    94,
+    156,
+    109,
+    125,
+    391,
+    375,
+    406,
+    828,
+    94,
+    656,
+    94
+  ],
+  "benchmarks": {
+    "lag-1116-rtt828-before": {
+      "encrypted_steam_proxy": false,
+      "simulated_rtt_ms": 828.0,
+      "seconds": 12.013033599999744,
+      "frames": 349,
+      "simulation_fps": 29.0517792275223,
+      "failed": false,
+      "input_latency_ms": {
+        "host_view": {
+          "host": 0.528,
+          "guest": 447.736,
+          "samples": 360
+        },
+        "client_view": {
+          "host": 447.31,
+          "guest": 894.69,
+          "samples": 300
+        }
+      },
+      "legacy_buffered": false,
+      "legacy_pacing": false,
+      "last_latency_window": {
+        "p0": {
+          "host": 0.0,
+          "guest": 446.35,
+          "fps": 30.242
+        },
+        "p1": {
+          "host": 430.533,
+          "guest": 877.917,
+          "fps": 29.098
+        }
+      }
+    },
+    "lag-1116-rtt828-after": {
+      "encrypted_steam_proxy": false,
+      "simulated_rtt_ms": 828.0,
+      "seconds": 12.004719399999885,
+      "frames": 710,
+      "simulation_fps": 59.14340655059433,
+      "failed": false,
+      "input_latency_ms": {
+        "host_view": {
+          "host": 0.411,
+          "guest": 763.043,
+          "samples": 720
+        },
+        "client_view": {
+          "host": 492.183,
+          "guest": 1254.815,
+          "samples": 720
+        }
+      },
+      "legacy_buffered": false,
+      "legacy_pacing": false,
+      "last_latency_window": {
+        "p0": {
+          "host": 0.533,
+          "guest": 436.233,
+          "fps": 56.497
+        },
+        "p1": {
+          "host": 496.133,
+          "guest": 931.833,
+          "fps": 60.0
+        }
+      }
+    },
+    "lag-1116-steam828-after": {
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 828.0,
+      "seconds": 10.001358299999993,
+      "frames": 589,
+      "simulation_fps": 58.89200069954502,
+      "failed": false,
+      "input_latency_ms": {
+        "host_view": {
+          "host": 0.369,
+          "guest": 1760.389,
+          "samples": 720
+        },
+        "client_view": {
+          "host": 483.042,
+          "guest": 2243.061,
+          "samples": 720
+        }
+      },
+      "legacy_buffered": false,
+      "legacy_pacing": false,
+      "last_latency_window": {
+        "p0": {
+          "host": 0.0,
+          "guest": 430.183,
+          "fps": 60.0
+        },
+        "p1": {
+          "host": 469.517,
+          "guest": 899.7,
+          "fps": 59.055
+        }
+      }
+    },
+    "lag-1116-steam95-after": {
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "seconds": 10.003629799999999,
+      "frames": 601,
+      "simulation_fps": 60.078192817571086,
+      "failed": false,
+      "input_latency_ms": {
+        "host_view": {
+          "host": 0.41,
+          "guest": 64.232,
+          "samples": 720
+        },
+        "client_view": {
+          "host": 102.1,
+          "guest": 165.922,
+          "samples": 720
+        }
+      },
+      "legacy_buffered": false,
+      "legacy_pacing": false,
+      "last_latency_window": {
+        "p0": {
+          "host": 0.517,
+          "guest": 66.367,
+          "fps": 60.0
+        },
+        "p1": {
+          "host": 103.65,
+          "guest": 169.5,
+          "fps": 60.976
+        }
+      }
+    },
+    "lag-1116-steam828-four": {
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 828.0,
+      "seconds": 10.001253099999758,
+      "frames": 540,
+      "simulation_fps": 53.99323410783526,
+      "failed": false,
+      "input_latency_ms": {
+        "host_view": {
+          "host": 0.211,
+          "guest": 1022.141,
+          "samples": 660
+        },
+        "client_view": {
+          "host": 448.686,
+          "guest": 1470.617,
+          "samples": 660
+        },
+        "client2_view": {
+          "host": 596.655,
+          "guest": 1618.585,
+          "samples": 660
+        },
+        "client3_view": {
+          "host": 448.377,
+          "guest": 1470.308,
+          "samples": 660
+        }
+      },
+      "legacy_buffered": false,
+      "legacy_pacing": false,
+      "last_latency_window": {
+        "p0": {
+          "host": 0.25,
+          "guest": 439.85,
+          "fps": 49.221
+        },
+        "p1": {
+          "host": 446.85,
+          "guest": 886.45,
+          "fps": 49.221
+        },
+        "p2": {
+          "host": 573.417,
+          "guest": 1013.017,
+          "fps": 49.221
+        },
+        "p3": {
+          "host": 447.633,
+          "guest": 887.233,
+          "fps": 49.221
+        }
+      }
+    },
+    "lag-1116-startup-outlier": {
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "seconds": 10.001623599999675,
+      "frames": 601,
+      "simulation_fps": 60.09024374802702,
+      "failed": false,
+      "input_latency_ms": {
+        "host_view": {
+          "host": 0.3,
+          "guest": 64.922,
+          "samples": 720
+        },
+        "client_view": {
+          "host": 101.851,
+          "guest": 166.474,
+          "samples": 720
+        }
+      },
+      "legacy_buffered": false,
+      "legacy_pacing": false,
+      "last_latency_window": {
+        "p0": {
+          "host": 0.0,
+          "guest": 61.717,
+          "fps": 60.0
+        },
+        "p1": {
+          "host": 95.55,
+          "guest": 157.267,
+          "fps": 60.0
+        }
+      }
+    }
+  },
+  "note": "Use last_latency_window for steady response. Cumulative endpoint input averages include neutral reports before first remote input at high RTT and are not valid steady-state latency estimates.",
+  "native_combat": {
+    "compared_frames": 900,
+    "input_mismatches": 0,
+    "delta_mismatches": 0,
+    "input_hashes": 13,
+    "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+    "state_frames": 900,
+    "active_character_frames": 900,
+    "state_mismatches": 0,
+    "first_state_mismatch": null,
+    "arena": "E_Lava_2",
+    "encrypted_steam_proxy": true,
+    "simulated_rtt_ms": 828.0,
+    "simulation_fps": 51.48407729594701,
+    "hazard_samples": 162,
+    "hazard_frames": [
+      120,
+      240,
+      360,
+      480,
+      600,
+      720,
+      840
+    ],
+    "hazard_pre_reconcile_mismatches": [],
+    "hazard_authority_samples": 126,
+    "hazard_mismatches": [],
+    "two_human_launch": true,
+    "live_local_source": true,
+    "online_character_state_checks": true,
+    "isolated_simulation_rng": true,
+    "character_position_ranges": [
+      586.6242904663086,
+      1097.7884521484375
+    ],
+    "passed": true,
+    "full_pose_frames": 900,
+    "full_pose_mismatches": 0
+  },
+  "native_effects": {
+    "compared_frames": 900,
+    "start_events": 9,
+    "missing_start_events": [],
+    "covered_kinds": [
+      1,
+      151,
+      204
+    ],
+    "missing_kinds": [],
+    "bad_effect_confirmations": 0,
+    "emitter_position_updates": 196,
+    "camera_samples": 60,
+    "camera_mismatches": 0,
+    "fighter_test_passed": true,
+    "hazard_mismatch_frames": [],
+    "parameter_checks": 0,
+    "parameter_mismatch_frames": [],
+    "nondefault_host_parameters": 0,
+    "initialized_effect_checks": 0,
+    "uninitialized_effect_frames": [],
+    "passed": true
+  },
+  "native_camera": {
+    "frames": 904,
+    "mismatch_frames": [],
+    "late_correction_frames": [],
+    "distinct_camera_transforms": 872,
+    "passed": true
+  },
+  "installed": [
+    {
+      "path": "C:\\Users\\steve\\Documents\\Wrath Unleashed\\Wrath Unleashed.exe",
+      "sha256": "4e6f97ba0c6766c6606afe4f9692c70af2ef75f5af495445490a65fbc9d9a689",
+      "version": "1.2.9"
+    },
+    {
+      "path": "F:\\Decomp Recomp Projects\\Wrath Unleashed Project\\Wrath Unleashed\\Wrath Unleashed.exe",
+      "sha256": "4e6f97ba0c6766c6606afe4f9692c70af2ef75f5af495445490a65fbc9d9a689",
+      "version": "1.2.9"
+    }
+  ]
+}

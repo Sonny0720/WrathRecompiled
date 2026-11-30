@@ -1,0 +1,69 @@
+{
+  "build": "1.3.2",
+  "host_log": "diagnostics/new-match-freeze-132/host-user.log",
+  "findings": [
+    "Host log records repeated SDR forwarding-address and relay-sequence errors in two failed new sessions.",
+    "Host starts a fresh Steam helper before each failed session; local helper carryover is not supported by this evidence.",
+    "Client times out after about 60 seconds; host waits for confirmations, then substitutes AI.",
+    "No game synchronization rejection precedes these disconnects."
+  ],
+  "change": "Restore Steam default ICE candidate policy instead of disabling all alternatives to SDR; keep rate backoff and timeouts. Log route changes without peer IP addresses.",
+  "transport_tests": [
+    {
+      "test": "TEST",
+      "reply": "OK 2097152 bytes verified through TCP adapters and actual Steam network-loopback sockets; 64 rounds in 531 ms; bulk_ms=1063 send_rate=2097152; half-close final reply verified",
+      "passed": true
+    },
+    {
+      "test": "TEST",
+      "reply": "OK 2097152 bytes verified through TCP adapters and actual Steam network-loopback sockets; 64 rounds in 421 ms; bulk_ms=1063 send_rate=2097152; half-close final reply verified",
+      "passed": true
+    },
+    {
+      "test": "TEST",
+      "reply": "OK 2097152 bytes verified through TCP adapters and actual Steam network-loopback sockets; 64 rounds in 437 ms; bulk_ms=1094 send_rate=2097152; half-close final reply verified",
+      "passed": true
+    },
+    {
+      "test": "TEST_STALL",
+      "reply": "OK 8388608 bytes verified through TCP adapters and actual Steam network-loopback sockets; 64 rounds in 422 ms; bulk_ms=8156 send_rate=2097152; half-close final reply verified; stalled receiver recovered; bounded queue=262144",
+      "passed": true
+    }
+  ],
+  "normal_pacing": {
+    "encrypted_steam_proxy": true,
+    "simulated_rtt_ms": 95.0,
+    "seconds": 10.005651999999827,
+    "frames": 601,
+    "simulation_fps": 60.06605066816339,
+    "failed": false,
+    "input_latency_ms": {
+      "host_view": {
+        "host": 0.287,
+        "guest": 64.298,
+        "samples": 600
+      },
+      "client_view": {
+        "host": 100.982,
+        "guest": 164.993,
+        "samples": 600
+      }
+    },
+    "legacy_buffered": false,
+    "legacy_pacing": false,
+    "last_latency_window": {
+      "p0": {
+        "host": 0.517,
+        "guest": 60.117,
+        "fps": 60.0
+      },
+      "p1": {
+        "host": 97.417,
+        "guest": 157.017,
+        "fps": 60.0
+      }
+    }
+  },
+  "limitation": "Local Steam socket-pair tests do not exercise the reported remote SDR route or demonstrate successful ICE fallback between these PCs. This is a routing mitigation requiring a remote retest.",
+  "helper_sha256": "c8a64cdae18a4e95b7a78a3b659a3c45391c1107dd2787cd86d0f2378ce9581f"
+}

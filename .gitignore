@@ -1,0 +1,53 @@
+# Original game files
+/ISO/
+/OriginalGame/
+/Wrath Unleashed/
+
+# Private development files
+/Project Archives/
+/Save Downloads/
+/Tools/
+/WrathUnleashedXbox.rep/
+/WrathUnleashedXbox.gpr
+/wrath_analysis.json
+
+# Proprietary SDK
+/steamworks_sdk_165/
+
+# Personal saves and original game data
+**/SaveData*/
+**/GameData/
+**/src/recomp/gen/
+*.iso
+*.xiso
+*.xbe
+*.pak
+*.lnk
+
+# Build artifacts
+**/build/
+**/out/
+**/bin/
+**/.vs/
+**/CMakeFiles/
+*.exe
+*.dll
+*.obj
+*.lib
+*.pdb
+*.log
+*.zip
+*.7z
+
+# Python caches
+**/__pycache__/
+*.pyc
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary source backups
+*.before_*

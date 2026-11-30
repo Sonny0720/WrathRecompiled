@@ -1,0 +1,13 @@
+STEAM ONLINE (SPACEWAR TEST BUILD)
+
+Keep Steam running and signed in. Every player needs a different Steam account on a different PC, and the same updated game folder.
+
+HOST: Leave Use Steam checked. Check Public Steam lobby to appear in Steam Matches. With Public off, only Steam friends of the host can join. Create Host, wait for guests, then Start Game.
+
+JOIN: Open Steam Matches. Filter by Map and Match size (2, 3 or 4 players), or leave either set to Any. Filters update the list automatically; Refresh searches again. Each row shows the host Steam account, game profile, map and occupied/total player slots. Select the room and Join selected. Choose your profile/faction and Connect. For a private room, paste the host's steam: code into Host IP or steam: lobby code. The separate direct-IP session code is not needed for Steam.
+
+Steam handles discovery and peer/relay connections; no website or domain is required. Steam may display Spacewar because this development build uses Valve's test App ID 480.
+
+Keep WrathSteam.exe, steam_api64.dll and steam_appid.txt beside Wrath Unleashed.exe. Share the updated folder, not only the main executable. Direct IP remains available by unchecking Use Steam on the host.
+
+Steam discovery and local Steam stream integrity were checked. A full match across two separate accounts/PCs still needs testing.

@@ -1,0 +1,137 @@
+{
+  "build": "1.3.0",
+  "supplied_logs": {
+    "host": "diagnostics/followup-130/host-user.log",
+    "client": "diagnostics/followup-130/client-user.log"
+  },
+  "observed_disconnect": "Both peers reported Steam reason 4001 after 25.7 seconds without remote traffic; host continued with AI takeover. No recorded state mismatch or crash at that point. Exact cause of real route loss remains unproven.",
+  "native_combat": {
+    "compared_frames": 600,
+    "input_mismatches": 0,
+    "delta_mismatches": 0,
+    "input_hashes": 9,
+    "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+    "state_frames": 600,
+    "active_character_frames": 600,
+    "state_mismatches": 0,
+    "first_state_mismatch": null,
+    "arena": "E_Lava_2",
+    "encrypted_steam_proxy": true,
+    "simulated_rtt_ms": 95.0,
+    "simulation_fps": 49.47081600458583,
+    "hazard_samples": 116,
+    "hazard_frames": [
+      120,
+      240,
+      360,
+      480,
+      600
+    ],
+    "hazard_pre_reconcile_mismatches": [],
+    "hazard_authority_samples": 102,
+    "hazard_mismatches": [],
+    "two_human_launch": true,
+    "live_local_source": true,
+    "online_character_state_checks": true,
+    "isolated_simulation_rng": true,
+    "character_position_ranges": [
+      473.1952133178711,
+      1097.787353515625
+    ],
+    "passed": true,
+    "full_pose_frames": 600,
+    "full_pose_mismatches": 0,
+    "moving_hit_effect": {
+      "instance": "57",
+      "expected_updates": 8,
+      "missing_or_mismatched_frames": []
+    }
+  },
+  "simulated_packet_outage_ms": 35000,
+  "confirmed_effect_messages": 188,
+  "normal_transport": {
+    "encrypted_steam_proxy": true,
+    "simulated_rtt_ms": 95.0,
+    "seconds": 10.009864900000139,
+    "frames": 601,
+    "simulation_fps": 60.04077038042658,
+    "failed": false,
+    "input_latency_ms": {
+      "host_view": {
+        "host": 0.0,
+        "guest": 65.412,
+        "samples": 600
+      },
+      "client_view": {
+        "host": 101.39,
+        "guest": 166.802,
+        "samples": 600
+      }
+    },
+    "legacy_buffered": false,
+    "legacy_pacing": false,
+    "last_latency_window": {
+      "p0": {
+        "host": 0.0,
+        "guest": 65.15,
+        "fps": 60.0
+      },
+      "p1": {
+        "host": 105.467,
+        "guest": 170.617,
+        "fps": 60.976
+      }
+    }
+  },
+  "transition_tests": [
+    {
+      "test": "host-first-combat-load",
+      "players": 2,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "host-first-combat-load",
+      "players": 4,
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "terminal-lifecycle",
+      "players": 2,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "terminal-lifecycle",
+      "players": 4,
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    }
+  ],
+  "additional_evidence": {
+    "recovery_before_backoff": "followup-130-game-outage-debug: failed with Steam ACK sequence decoding warnings despite longer timeout",
+    "recovery_after_backoff": "followup-130-game-recovery: recovered and both peers completed synchronized reload at frame 882 with live=3; 900-frame harness ended at natural reload, so not reported as a full 900-frame pass",
+    "hazard_regression": "followup-130-final exposed lava fireball drift at frame 360; corrected in final run"
+  },
+  "files": {
+    "WrathUnleashedPC.exe": "4c6dc5a9d527d98ff3336c848d80a473029b567ddf532692cfacef1b92c5f228",
+    "WrathSteam.exe": "aab9bc3136d73004fa628559ed6a95d50ad9ec2c69db6b3e49baacb98ddd0367"
+  }
+}

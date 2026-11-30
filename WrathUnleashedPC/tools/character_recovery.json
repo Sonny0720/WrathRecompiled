@@ -1,0 +1,614 @@
+[
+  {
+    "start": 3161616,
+    "end": 3161960,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Combo_Signature1@TCharacter_Giantess@@UAEXJF@Z"
+  },
+  {
+    "start": 3163712,
+    "end": 3164144,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Super_SHE@TCharacter_Giantess@@UAEXJF@Z"
+  },
+  {
+    "start": 3210864,
+    "end": 3211816,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Running_Heavy_Opener@TCharacter_Juggerna@@UAEXJF@Z"
+  },
+  {
+    "start": 3211888,
+    "end": 3212352,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Running_Heavy_Combo@TCharacter_Juggerna@@UAEXJF@Z"
+  },
+  {
+    "start": 3212416,
+    "end": 3213312,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Running_Heavy_Ender@TCharacter_Juggerna@@UAEXJF@Z"
+  },
+  {
+    "start": 3213408,
+    "end": 3214360,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Combo_Signature1@TCharacter_Juggerna@@UAEXJF@Z"
+  },
+  {
+    "start": 3215280,
+    "end": 3215856,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Super_SLC@TCharacter_Juggerna@@UAEXJF@Z"
+  },
+  {
+    "start": 3224528,
+    "end": 3224816,
+    "corrected": false,
+    "symbol": "?Sequence_C_TwitchHit_R@TCharacter_Juggerna@@UAEXJF@Z"
+  },
+  {
+    "start": 3258000,
+    "end": 3258896,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Running_Light_Opener@TCharacter_Dragon@@UAEXJF@Z"
+  },
+  {
+    "start": 3272288,
+    "end": 3272624,
+    "corrected": false,
+    "symbol": "?Sequence_C_TwitchHit_R@TCharacter_Dragon@@UAEXJF@Z"
+  },
+  {
+    "start": 3275952,
+    "end": 3276256,
+    "corrected": false,
+    "symbol": "?Sequence_C_StaggerHit_B@TCharacter_Dragon@@UAEXJF@Z"
+  },
+  {
+    "start": 3276256,
+    "end": 3276656,
+    "corrected": false,
+    "symbol": "?Sequence_C_BlowoutHit@TCharacter_Dragon@@UAEXJF@Z"
+  },
+  {
+    "start": 3299616,
+    "end": 3300080,
+    "corrected": false,
+    "symbol": "?Sequence_SD_BlinkVanish_B@TCharacter_Genie@@UAEXJF@Z"
+  },
+  {
+    "start": 3304432,
+    "end": 3305016,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Running_Light_Opener@TCharacter_Genie@@UAEXJF@Z"
+  },
+  {
+    "start": 3318848,
+    "end": 3319136,
+    "corrected": false,
+    "symbol": "?Sequence_C_TwitchHit_R@TCharacter_Genie@@UAEXJF@Z"
+  },
+  {
+    "start": 3402144,
+    "end": 3403072,
+    "corrected": false,
+    "symbol": "?Sequence_SD_DodgeForward@TCharacter_OgreMage@@UAEXJF@Z"
+  },
+  {
+    "start": 3406176,
+    "end": 3406464,
+    "corrected": false,
+    "symbol": "?Sequence_C_TwitchHit_R@TCharacter_OgreMage@@UAEXJF@Z"
+  },
+  {
+    "start": 3431984,
+    "end": 3432460,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Standing_Heavy_Ender@TCharacter_LOarch@@UAEXJF@Z"
+  },
+  {
+    "start": 3435152,
+    "end": 3435788,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Running_Heavy_Combo@TCharacter_LOarch@@UAEXJF@Z"
+  },
+  {
+    "start": 3435856,
+    "end": 3436412,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Running_Heavy_Ender@TCharacter_LOarch@@UAEXJF@Z"
+  },
+  {
+    "start": 3437520,
+    "end": 3438384,
+    "corrected": false,
+    "symbol": "?Sequence_SD_DodgeLeft@TCharacter_LOarch@@UAEXJF@Z"
+  },
+  {
+    "start": 3443760,
+    "end": 3444048,
+    "corrected": false,
+    "symbol": "?Sequence_C_TwitchHit_R@TCharacter_LOarch@@UAEXJF@Z"
+  },
+  {
+    "start": 3453072,
+    "end": 3453616,
+    "corrected": false,
+    "symbol": "?Sequence_Block_React_Heavy@TCharacter_LOarch@@UAEXJF@Z"
+  },
+  {
+    "start": 3479088,
+    "end": 3479868,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Standing_Heavy_Ender@TCharacter_Nightmar@@UAEXJF@Z"
+  },
+  {
+    "start": 3482880,
+    "end": 3483552,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Running_Heavy_Combo@TCharacter_Nightmar@@UAEXJF@Z"
+  },
+  {
+    "start": 3483616,
+    "end": 3484732,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Running_Heavy_Ender@TCharacter_Nightmar@@UAEXJF@Z"
+  },
+  {
+    "start": 3485888,
+    "end": 3486400,
+    "corrected": false,
+    "symbol": "?Sequence_SD_BackAttack@TCharacter_Nightmar@@UAEXJF@Z"
+  },
+  {
+    "start": 3494256,
+    "end": 3494544,
+    "corrected": false,
+    "symbol": "?Sequence_C_TwitchHit_R@TCharacter_Nightmar@@UAEXJF@Z"
+  },
+  {
+    "start": 3536432,
+    "end": 3536720,
+    "corrected": false,
+    "symbol": "?Sequence_C_TwitchHit_R@TCharacter_FireGian@@UAEXJF@Z"
+  },
+  {
+    "start": 3567696,
+    "end": 3568044,
+    "corrected": false,
+    "symbol": "?Sequence_SD_BackAttack@TCharacter_LCarch@@UAEXJF@Z"
+  },
+  {
+    "start": 3574976,
+    "end": 3575264,
+    "corrected": false,
+    "symbol": "?Sequence_C_TwitchHit_R@TCharacter_LCarch@@UAEXJF@Z"
+  },
+  {
+    "start": 3603808,
+    "end": 3605040,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Standing_Light_Ender@TCharacter_IronGole@@UAEXJF@Z"
+  },
+  {
+    "start": 3606976,
+    "end": 3608592,
+    "corrected": false,
+    "symbol": "?Sequence_SD_AI_SHO@TCharacter_IronGole@@UAEXJF@Z"
+  },
+  {
+    "start": 3617680,
+    "end": 3618192,
+    "corrected": false,
+    "symbol": "?Sequence_SD_BackAttack@TCharacter_IronGole@@UAEXJF@Z"
+  },
+  {
+    "start": 3624304,
+    "end": 3624592,
+    "corrected": false,
+    "symbol": "?Sequence_C_TwitchHit_R@TCharacter_IronGole@@UAEXJF@Z"
+  },
+  {
+    "start": 3663600,
+    "end": 3663888,
+    "corrected": false,
+    "symbol": "?Sequence_C_TwitchHit_R@TCharacter_Cyclops@@UAEXJF@Z"
+  },
+  {
+    "start": 3713824,
+    "end": 3714496,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Standing_Heavy_Combo@TCharacter_ArchDemon@@UAEXJF@Z"
+  },
+  {
+    "start": 3728784,
+    "end": 3729072,
+    "corrected": false,
+    "symbol": "?Sequence_C_TwitchHit_R@TCharacter_ArchDemon@@UAEXJF@Z"
+  },
+  {
+    "start": 3785728,
+    "end": 3786272,
+    "corrected": false,
+    "symbol": "?Sequence_SD_BackAttack@TCharacter_Elementa@@UAEXJF@Z"
+  },
+  {
+    "start": 3786272,
+    "end": 3787344,
+    "corrected": false,
+    "symbol": "?Sequence_SD_DodgeLeft@TCharacter_Elementa@@UAEXJF@Z"
+  },
+  {
+    "start": 3793584,
+    "end": 3793872,
+    "corrected": false,
+    "symbol": "?Sequence_C_TwitchHit_R@TCharacter_Elementa@@UAEXJF@Z"
+  },
+  {
+    "start": 3823760,
+    "end": 3824496,
+    "corrected": false,
+    "symbol": "?Sequence_SD_AI_SHO@TCharacter_DCarch@@UAEXJF@Z"
+  },
+  {
+    "start": 3830272,
+    "end": 3831136,
+    "corrected": false,
+    "symbol": "?Sequence_SD_DodgeLeft@TCharacter_DCarch@@UAEXJF@Z"
+  },
+  {
+    "start": 3836576,
+    "end": 3836864,
+    "corrected": false,
+    "symbol": "?Sequence_C_TwitchHit_R@TCharacter_DCarch@@UAEXJF@Z"
+  },
+  {
+    "start": 3883248,
+    "end": 3883536,
+    "corrected": false,
+    "symbol": "?Sequence_C_TwitchHit_R@TCharacter_DOarch@@UAEXJF@Z"
+  },
+  {
+    "start": 3923888,
+    "end": 3924176,
+    "corrected": false,
+    "symbol": "?Sequence_C_TwitchHit_R@TCharacter_SpiritAr@@UAEXJF@Z"
+  },
+  {
+    "start": 3946352,
+    "end": 3946736,
+    "corrected": false,
+    "symbol": "?Sequence_SD_MagicShield_Enter@TCharacter_LOgod@@UAEXJF@Z"
+  },
+  {
+    "start": 3949504,
+    "end": 3950740,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Standing_Heavy_Opener@TCharacter_LOgod@@UAEXJF@Z"
+  },
+  {
+    "start": 3950816,
+    "end": 3951688,
+    "corrected": false,
+    "symbol": "?Sequence_SD_AI_SHO@TCharacter_LOgod@@UAEXJF@Z"
+  },
+  {
+    "start": 3953760,
+    "end": 3954568,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Running_Light_Combo@TCharacter_LOgod@@UAEXJF@Z"
+  },
+  {
+    "start": 3955424,
+    "end": 3956276,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Running_Heavy_Opener@TCharacter_LOgod@@UAEXJF@Z"
+  },
+  {
+    "start": 3956368,
+    "end": 3957104,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Running_Heavy_Combo@TCharacter_LOgod@@UAEXJF@Z"
+  },
+  {
+    "start": 4001968,
+    "end": 4002704,
+    "corrected": false,
+    "symbol": "?Sequence_SD_SummonEspiritLoop@TCharacter_LCgod@@UAEXJF@Z"
+  },
+  {
+    "start": 4003184,
+    "end": 4003424,
+    "corrected": false,
+    "symbol": "?Sequence_SD_FlopBack@TCharacter_LCgod@@UAEXJF@Z"
+  },
+  {
+    "start": 4003424,
+    "end": 4003664,
+    "corrected": false,
+    "symbol": "?Sequence_SD_FlopLeft@TCharacter_LCgod@@UAEXJF@Z"
+  },
+  {
+    "start": 4003664,
+    "end": 4003904,
+    "corrected": false,
+    "symbol": "?Sequence_SD_FlopRight@TCharacter_LCgod@@UAEXJF@Z"
+  },
+  {
+    "start": 4003904,
+    "end": 4004652,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Standing_Light_Opener@TCharacter_LCgod@@UAEXJF@Z"
+  },
+  {
+    "start": 4004704,
+    "end": 4005412,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Standing_Light_Combo@TCharacter_LCgod@@UAEXJF@Z"
+  },
+  {
+    "start": 4007280,
+    "end": 4008016,
+    "corrected": false,
+    "symbol": "?Sequence_SD_AI_SHO@TCharacter_LCgod@@UAEXJF@Z"
+  },
+  {
+    "start": 4009360,
+    "end": 4010236,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Running_Light_Opener@TCharacter_LCgod@@UAEXJF@Z"
+  },
+  {
+    "start": 4010336,
+    "end": 4011044,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Running_Light_Combo@TCharacter_LCgod@@UAEXJF@Z"
+  },
+  {
+    "start": 4015664,
+    "end": 4016368,
+    "corrected": false,
+    "symbol": "?Sequence_SD_DodgeLeft@TCharacter_LCgod@@UAEXJF@Z"
+  },
+  {
+    "start": 4062512,
+    "end": 4063500,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Running_Heavy_Ender@TCharacter_DOgod@@UAEXJF@Z"
+  },
+  {
+    "start": 4064864,
+    "end": 4065568,
+    "corrected": false,
+    "symbol": "?Sequence_SD_DodgeLeft@TCharacter_DOgod@@UAEXJF@Z"
+  },
+  {
+    "start": 4102720,
+    "end": 4103304,
+    "corrected": false,
+    "symbol": "?Sequence_SD_Standing_Heavy_Ender@TCharacter_DCgod@@UAEXJF@Z"
+  },
+  {
+    "start": 4107808,
+    "end": 4108512,
+    "corrected": false,
+    "symbol": "?Sequence_SD_DodgeLeft@TCharacter_DCgod@@UAEXJF@Z"
+  },
+  {
+    "start": 3113408,
+    "end": 3114120,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Standing_Light_Combo@TCharacter_Centaur@@UAEXJF@Z"
+  },
+  {
+    "start": 3114176,
+    "end": 3114480,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Standing_Light_Ender@TCharacter_Centaur@@UAEXJF@Z"
+  },
+  {
+    "start": 3114544,
+    "end": 3115452,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Standing_Heavy_Opener@TCharacter_Centaur@@UAEXJF@Z"
+  },
+  {
+    "start": 3116256,
+    "end": 3116652,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Standing_Heavy_Ender@TCharacter_Centaur@@UAEXJF@Z"
+  },
+  {
+    "start": 3116720,
+    "end": 3117300,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Running_Light_Opener@TCharacter_Centaur@@UAEXJF@Z"
+  },
+  {
+    "start": 3118416,
+    "end": 3118988,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Running_Heavy_Opener@TCharacter_Centaur@@UAEXJF@Z"
+  },
+  {
+    "start": 3159264,
+    "end": 3159588,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Running_Light_Ender@TCharacter_Giantess@@UAEXJF@Z"
+  },
+  {
+    "start": 3159648,
+    "end": 3160248,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Running_Heavy_Opener@TCharacter_Giantess@@UAEXJF@Z"
+  },
+  {
+    "start": 3209344,
+    "end": 3210056,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Running_Light_Combo@TCharacter_Juggerna@@UAEXJF@Z"
+  },
+  {
+    "start": 3210128,
+    "end": 3210780,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Running_Light_Ender@TCharacter_Juggerna@@UAEXJF@Z"
+  },
+  {
+    "start": 3305584,
+    "end": 3305868,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Running_Light_Ender@TCharacter_Genie@@UAEXJF@Z"
+  },
+  {
+    "start": 3308064,
+    "end": 3308564,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Combo_Signature1@TCharacter_Genie@@UAEXJF@Z"
+  },
+  {
+    "start": 3395744,
+    "end": 3396076,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Running_Light_Ender@TCharacter_OgreMage@@UAEXJF@Z"
+  },
+  {
+    "start": 3434464,
+    "end": 3435076,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Running_Heavy_Opener@TCharacter_LOarch@@UAEXJF@Z"
+  },
+  {
+    "start": 3558864,
+    "end": 3559532,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Standing_Light_Opener@TCharacter_LCarch@@UAEXJF@Z"
+  },
+  {
+    "start": 3559584,
+    "end": 3560252,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Standing_Light_Combo@TCharacter_LCarch@@UAEXJF@Z"
+  },
+  {
+    "start": 3560320,
+    "end": 3560616,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Standing_Light_Ender@TCharacter_LCarch@@UAEXJF@Z"
+  },
+  {
+    "start": 3566768,
+    "end": 3567584,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Running_Heavy_Ender@TCharacter_LCarch@@UAEXJF@Z"
+  },
+  {
+    "start": 3651168,
+    "end": 3651580,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Standing_Heavy_Combo@TCharacter_Cyclops@@UAEXJF@Z"
+  },
+  {
+    "start": 3651648,
+    "end": 3652316,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Standing_Heavy_Ender@TCharacter_Cyclops@@UAEXJF@Z"
+  },
+  {
+    "start": 3652400,
+    "end": 3653260,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Running_Light_Opener@TCharacter_Cyclops@@UAEXJF@Z"
+  },
+  {
+    "start": 3653312,
+    "end": 3654112,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Running_Light_Combo@TCharacter_Cyclops@@UAEXJF@Z"
+  },
+  {
+    "start": 3718224,
+    "end": 3718684,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Running_Heavy_Combo@TCharacter_ArchDemon@@UAEXJF@Z"
+  },
+  {
+    "start": 3718736,
+    "end": 3719500,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Running_Heavy_Ender@TCharacter_ArchDemon@@UAEXJF@Z"
+  },
+  {
+    "start": 3767888,
+    "end": 3768796,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Standing_Light_Opener@TCharacter_Elementa@@UAEXJF@Z"
+  },
+  {
+    "start": 3828176,
+    "end": 3828488,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Running_Heavy_Combo@TCharacter_DCarch@@UAEXJF@Z"
+  },
+  {
+    "start": 3828560,
+    "end": 3829220,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Running_Heavy_Ender@TCharacter_DCarch@@UAEXJF@Z"
+  },
+  {
+    "start": 3829344,
+    "end": 3829656,
+    "corrected": true,
+    "symbol": "?Sequence_SD_BackAttack@TCharacter_DCarch@@UAEXJF@Z"
+  },
+  {
+    "start": 3866816,
+    "end": 3867496,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Standing_Light_Combo@TCharacter_DOarch@@UAEXJF@Z"
+  },
+  {
+    "start": 3867568,
+    "end": 3868284,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Standing_Light_Ender@TCharacter_DOarch@@UAEXJF@Z"
+  },
+  {
+    "start": 4098384,
+    "end": 4099108,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Standing_Light_Opener@TCharacter_DCgod@@UAEXJF@Z"
+  },
+  {
+    "start": 4099152,
+    "end": 4099836,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Standing_Light_Combo@TCharacter_DCgod@@UAEXJF@Z"
+  },
+  {
+    "start": 4099888,
+    "end": 4100424,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Standing_Light_Ender@TCharacter_DCgod@@UAEXJF@Z"
+  },
+  {
+    "start": 4100496,
+    "end": 4101472,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Standing_Heavy_Opener@TCharacter_DCgod@@UAEXJF@Z"
+  },
+  {
+    "start": 4101552,
+    "end": 4102252,
+    "corrected": true,
+    "symbol": "?Sequence_SD_AI_SHO@TCharacter_DCgod@@UAEXJF@Z"
+  },
+  {
+    "start": 4102288,
+    "end": 4102664,
+    "corrected": true,
+    "symbol": "?Sequence_SD_Standing_Heavy_Combo@TCharacter_DCgod@@UAEXJF@Z"
+  }
+]

@@ -1,0 +1,2689 @@
+{
+  "version": "1.2.9",
+  "source_sha256": "ab06c4fc1dafbb13278cd19a6eb89086cdba42162c0e6a231ccc2b9fdf1e7cb2",
+  "arena_baseline": [
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 10,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Dead_1",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 48.17022590006662,
+      "hazard_samples": 95,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [
+        600
+      ],
+      "hazard_authority_samples": 60,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        556.057678224224,
+        914.3176269527974
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Elementa,FireGian"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 10,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Dead_2",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 45.91470963909637,
+      "hazard_samples": 136,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 90,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        761.3511352539062,
+        613.5339965820312
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "LCgod,LOgod"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 10,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Dead_3",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 47.088005942681406,
+      "hazard_samples": 65,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [
+        600
+      ],
+      "hazard_authority_samples": 70,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        761.3814464922325,
+        654.9548950195312
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Dragon,ArchDemon"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 10,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Desert_1",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 46.29902196709291,
+      "hazard_samples": 115,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 80,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        806.6749877929688,
+        697.4846801757812
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Genie,Djinn"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 10,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Desert_2",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 48.71855291978354,
+      "hazard_samples": 195,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [
+        600
+      ],
+      "hazard_authority_samples": 190,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        731.89794921875,
+        697.9371948241367
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Giantess,Cyclops"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 9,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Desert_3",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 45.551750512862235,
+      "hazard_samples": 175,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 190,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        628.944902420044,
+        794.9854125971175
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Nightmar,OgreMage"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 10,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Ethereal_1",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 45.76034409601367,
+      "hazard_samples": 99,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 260,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        661.9599151611328,
+        697.1026000976562
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Juggerna,SpiritAr"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 9,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Ethereal_2",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 49.37510735170979,
+      "hazard_samples": 145,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 530,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        691.509521484375,
+        520.4696979522705
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Centaur,Unicorn"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 9,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Ethereal_3",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 48.46276645288193,
+      "hazard_samples": 115,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [
+        360
+      ],
+      "hazard_authority_samples": 420,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        961.3450088500977,
+        939.9336242675781
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "DCarch,DOarch"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 9,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Glacier_1",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 47.23228401556458,
+      "hazard_samples": 100,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 80,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        748.3011474625052,
+        608.9449462887349
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Elementa,FireGian"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 10,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Glacier_2",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 31.299497364594217,
+      "hazard_samples": 150,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 150,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        1032.4923095703125,
+        484.588134765625
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "LCgod,LOgod"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 9,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Glacier_3",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 42.24912836573054,
+      "hazard_samples": 140,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 130,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        732.2974243164062,
+        680.1087493896484
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Dragon,ArchDemon"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 10,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Lava_1",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 42.01366990499963,
+      "hazard_samples": 106,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 70,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        725.2361450195399,
+        754.0859298706055
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Genie,Djinn"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 10,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Lava_2",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 44.36323754727655,
+      "hazard_samples": 116,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 90,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        583.9676513671875,
+        1076.9393314095737
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Giantess,Cyclops"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 10,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Lava_3",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 41.352822527311936,
+      "hazard_samples": 120,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 70,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        1021.7943420410156,
+        1062.1390228271484
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Nightmar,OgreMage"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 9,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Mountain_1",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 47.64804668400927,
+      "hazard_samples": 130,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 100,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        922.5864715576172,
+        834.4342956542969
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Juggerna,SpiritAr"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 10,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Mountain_2",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 44.15475980157947,
+      "hazard_samples": 155,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 120,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        919.9230041503906,
+        1046.972499847412
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Centaur,Unicorn"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 9,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Mountain_3",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 46.66948610731454,
+      "hazard_samples": 175,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 100,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        2048.345375061035,
+        2023.0149841308594
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "DCarch,DOarch"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 10,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Plains_1",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 46.031347602036234,
+      "hazard_samples": 95,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 40,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        694.6210784912109,
+        803.7119750973286
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Elementa,FireGian"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 10,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Plains_2",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 40.256732184572954,
+      "hazard_samples": 170,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 70,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        793.7830810546875,
+        565.3784179687515
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "LCgod,LOgod"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 10,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Plains_3",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 40.75265763017977,
+      "hazard_samples": 165,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 70,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        616.6601940508262,
+        759.5234985351562
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Dragon,ArchDemon"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 10,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Sea_1",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 26.81923071104024,
+      "hazard_samples": 106,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 70,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        802.7225952148433,
+        1099.0559082031245
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Genie,Djinn"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 10,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Sea_2",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 29.082478202274483,
+      "hazard_samples": 161,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 80,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        730.2168579101562,
+        692.8662728586135
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Giantess,Cyclops"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 10,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Sea_3",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 27.75656271157248,
+      "hazard_samples": 190,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 70,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        1036.099626051262,
+        622.2434997558594
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Nightmar,OgreMage"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 10,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Swamp_1",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 28.239887830541488,
+      "hazard_samples": 115,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 60,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        795.3705444335938,
+        576.9022827148438
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Juggerna,SpiritAr"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 10,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Swamp_2",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 29.287562744685843,
+      "hazard_samples": 200,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 120,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        634.5969848632812,
+        762.5441284179688
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Centaur,Unicorn"
+    },
+    {
+      "compared_frames": 600,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 9,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 600,
+      "active_character_frames": 600,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Swamp_3",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 37.16905267297663,
+      "hazard_samples": 150,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 100,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        647.9796752929544,
+        664.2116088867188
+      ],
+      "passed": true,
+      "full_pose_frames": 600,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "DCarch,DOarch"
+    }
+  ],
+  "extended_attacks": [
+    {
+      "compared_frames": 1200,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 19,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 1200,
+      "active_character_frames": 1200,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Dead_1",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 40.83115613375301,
+      "hazard_samples": 191,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600,
+        720,
+        840,
+        960,
+        1080,
+        1200
+      ],
+      "hazard_pre_reconcile_mismatches": [
+        600,
+        720,
+        840,
+        960,
+        1080,
+        1200
+      ],
+      "hazard_authority_samples": 120,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        556.057678224224,
+        1045.2065429684224
+      ],
+      "passed": true,
+      "full_pose_frames": 1200,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Elementa,FireGian"
+    },
+    {
+      "compared_frames": 1200,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 19,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 1200,
+      "active_character_frames": 1200,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Desert_2",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 42.048756723201286,
+      "hazard_samples": 390,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600,
+        720,
+        840,
+        960,
+        1080,
+        1200
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 380,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        713.35107421875,
+        968.1689453125
+      ],
+      "passed": true,
+      "full_pose_frames": 1200,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "LCgod,LOgod"
+    },
+    {
+      "compared_frames": 1200,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 19,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 1200,
+      "active_character_frames": 1200,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Ethereal_2",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 42.60706499149151,
+      "hazard_samples": 290,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600,
+        720,
+        840,
+        960,
+        1080,
+        1200
+      ],
+      "hazard_pre_reconcile_mismatches": [
+        600
+      ],
+      "hazard_authority_samples": 1060,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        1453.7958984375,
+        1318.5186767578125
+      ],
+      "passed": true,
+      "full_pose_frames": 1200,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Dragon,ArchDemon"
+    },
+    {
+      "compared_frames": 1200,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 19,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 1200,
+      "active_character_frames": 1200,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Glacier_1",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 41.805584127775866,
+      "hazard_samples": 200,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600,
+        720,
+        840,
+        960,
+        1080,
+        1200
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 160,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        737.2414550781247,
+        625.2050781249997
+      ],
+      "passed": true,
+      "full_pose_frames": 1200,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Genie,Djinn"
+    },
+    {
+      "compared_frames": 1200,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 19,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 1200,
+      "active_character_frames": 1200,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Lava_2",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 41.24728719174584,
+      "hazard_samples": 231,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600,
+        720,
+        840,
+        960,
+        1080,
+        1200
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 180,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        1550.9040832519531,
+        1625.4166263314487
+      ],
+      "passed": true,
+      "full_pose_frames": 1200,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Giantess,Cyclops"
+    },
+    {
+      "compared_frames": 1200,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 19,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 1200,
+      "active_character_frames": 1200,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Mountain_1",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 43.008986599926004,
+      "hazard_samples": 260,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600,
+        720,
+        840,
+        960,
+        1080,
+        1200
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 200,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        924.5605773925781,
+        854.9166717529297
+      ],
+      "passed": true,
+      "full_pose_frames": 1200,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Nightmar,OgreMage"
+    },
+    {
+      "compared_frames": 1200,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 18,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 1200,
+      "active_character_frames": 1200,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Plains_3",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 32.272064476602225,
+      "hazard_samples": 330,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600,
+        720,
+        840,
+        960,
+        1080,
+        1200
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 140,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        806.4428863525391,
+        1895.809814453125
+      ],
+      "passed": true,
+      "full_pose_frames": 1200,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Juggerna,SpiritAr"
+    },
+    {
+      "compared_frames": 1200,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 19,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 1200,
+      "active_character_frames": 1200,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Sea_2",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 25.13182929742213,
+      "hazard_samples": 322,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600,
+        720,
+        840,
+        960,
+        1080,
+        1200
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 160,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        808.8175659179688,
+        1322.1895446777344
+      ],
+      "passed": true,
+      "full_pose_frames": 1200,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "Centaur,Unicorn"
+    },
+    {
+      "compared_frames": 1200,
+      "input_mismatches": 0,
+      "delta_mismatches": 0,
+      "input_hashes": 19,
+      "scope": "exact articulated physics, current/previous visible pose, freeze presentation, input, timing and health; arena audits reported separately",
+      "state_frames": 1200,
+      "active_character_frames": 1200,
+      "state_mismatches": 0,
+      "first_state_mismatch": null,
+      "arena": "E_Swamp_3",
+      "encrypted_steam_proxy": true,
+      "simulated_rtt_ms": 95.0,
+      "simulation_fps": 30.76962830793341,
+      "hazard_samples": 300,
+      "hazard_frames": [
+        120,
+        240,
+        360,
+        480,
+        600,
+        720,
+        840,
+        960,
+        1080,
+        1200
+      ],
+      "hazard_pre_reconcile_mismatches": [],
+      "hazard_authority_samples": 200,
+      "hazard_mismatches": [],
+      "two_human_launch": true,
+      "live_local_source": true,
+      "online_character_state_checks": true,
+      "isolated_simulation_rng": true,
+      "character_position_ranges": [
+        647.9514160156107,
+        664.2128295898438
+      ],
+      "passed": true,
+      "full_pose_frames": 1200,
+      "full_pose_mismatches": 0,
+      "returncode": 0,
+      "pair": "DCarch,DOarch"
+    }
+  ],
+  "effects": {
+    "E_Dead_1": {
+      "compared_frames": 1200,
+      "start_events": 17,
+      "missing_start_events": [],
+      "covered_kinds": [
+        1,
+        91,
+        95,
+        206,
+        212,
+        228
+      ],
+      "missing_kinds": [],
+      "bad_effect_confirmations": 0,
+      "emitter_position_updates": 1010,
+      "camera_samples": 80,
+      "camera_mismatches": 0,
+      "fighter_test_passed": true,
+      "hazard_mismatch_frames": [],
+      "parameter_checks": 1030,
+      "parameter_mismatch_frames": [],
+      "nondefault_host_parameters": 0,
+      "initialized_effect_checks": 20,
+      "uninitialized_effect_frames": [],
+      "passed": true
+    },
+    "E_Desert_2": {
+      "compared_frames": 1200,
+      "start_events": 10,
+      "missing_start_events": [],
+      "covered_kinds": [
+        1,
+        151,
+        214,
+        228
+      ],
+      "missing_kinds": [],
+      "bad_effect_confirmations": 0,
+      "emitter_position_updates": 130,
+      "camera_samples": 80,
+      "camera_mismatches": 0,
+      "fighter_test_passed": true,
+      "hazard_mismatch_frames": [],
+      "parameter_checks": 146,
+      "parameter_mismatch_frames": [],
+      "nondefault_host_parameters": 0,
+      "initialized_effect_checks": 16,
+      "uninitialized_effect_frames": [],
+      "passed": true
+    },
+    "E_Ethereal_2": {
+      "compared_frames": 1200,
+      "start_events": 9,
+      "missing_start_events": [],
+      "covered_kinds": [
+        1,
+        136,
+        196,
+        206
+      ],
+      "missing_kinds": [],
+      "bad_effect_confirmations": 0,
+      "emitter_position_updates": 84,
+      "camera_samples": 80,
+      "camera_mismatches": 0,
+      "fighter_test_passed": true,
+      "hazard_mismatch_frames": [],
+      "parameter_checks": 98,
+      "parameter_mismatch_frames": [],
+      "nondefault_host_parameters": 0,
+      "initialized_effect_checks": 14,
+      "uninitialized_effect_frames": [],
+      "passed": true
+    },
+    "E_Glacier_1": {
+      "compared_frames": 1200,
+      "start_events": 23,
+      "missing_start_events": [],
+      "covered_kinds": [
+        1,
+        12,
+        13,
+        196,
+        206,
+        240,
+        241,
+        242,
+        255
+      ],
+      "missing_kinds": [],
+      "bad_effect_confirmations": 0,
+      "emitter_position_updates": 1130,
+      "camera_samples": 80,
+      "camera_mismatches": 0,
+      "fighter_test_passed": true,
+      "hazard_mismatch_frames": [],
+      "parameter_checks": 1175,
+      "parameter_mismatch_frames": [],
+      "nondefault_host_parameters": 0,
+      "initialized_effect_checks": 45,
+      "uninitialized_effect_frames": [],
+      "passed": true
+    },
+    "E_Lava_2": {
+      "compared_frames": 1200,
+      "start_events": 24,
+      "missing_start_events": [],
+      "covered_kinds": [
+        1,
+        10,
+        18,
+        108,
+        196,
+        204,
+        210
+      ],
+      "missing_kinds": [],
+      "bad_effect_confirmations": 0,
+      "emitter_position_updates": 961,
+      "camera_samples": 80,
+      "camera_mismatches": 0,
+      "fighter_test_passed": true,
+      "hazard_mismatch_frames": [],
+      "parameter_checks": 1008,
+      "parameter_mismatch_frames": [],
+      "nondefault_host_parameters": 0,
+      "initialized_effect_checks": 47,
+      "uninitialized_effect_frames": [],
+      "passed": true
+    },
+    "E_Mountain_1": {
+      "compared_frames": 1200,
+      "start_events": 18,
+      "missing_start_events": [],
+      "covered_kinds": [
+        193,
+        196,
+        215,
+        241,
+        242,
+        255
+      ],
+      "missing_kinds": [],
+      "bad_effect_confirmations": 0,
+      "emitter_position_updates": 905,
+      "camera_samples": 80,
+      "camera_mismatches": 0,
+      "fighter_test_passed": true,
+      "hazard_mismatch_frames": [],
+      "parameter_checks": 942,
+      "parameter_mismatch_frames": [],
+      "nondefault_host_parameters": 0,
+      "initialized_effect_checks": 37,
+      "uninitialized_effect_frames": [],
+      "passed": true
+    },
+    "E_Plains_3": {
+      "compared_frames": 1200,
+      "start_events": 29,
+      "missing_start_events": [],
+      "covered_kinds": [
+        1,
+        12,
+        13,
+        145,
+        206,
+        216,
+        224,
+        225
+      ],
+      "missing_kinds": [],
+      "bad_effect_confirmations": 0,
+      "emitter_position_updates": 293,
+      "camera_samples": 80,
+      "camera_mismatches": 0,
+      "fighter_test_passed": true,
+      "hazard_mismatch_frames": [],
+      "parameter_checks": 351,
+      "parameter_mismatch_frames": [],
+      "nondefault_host_parameters": 0,
+      "initialized_effect_checks": 58,
+      "uninitialized_effect_frames": [],
+      "passed": true
+    },
+    "E_Sea_2": {
+      "compared_frames": 1200,
+      "start_events": 24,
+      "missing_start_events": [],
+      "covered_kinds": [
+        1,
+        4,
+        16,
+        199,
+        213,
+        220,
+        241,
+        242,
+        255,
+        256,
+        264
+      ],
+      "missing_kinds": [],
+      "bad_effect_confirmations": 0,
+      "emitter_position_updates": 712,
+      "camera_samples": 80,
+      "camera_mismatches": 0,
+      "fighter_test_passed": true,
+      "hazard_mismatch_frames": [],
+      "parameter_checks": 757,
+      "parameter_mismatch_frames": [],
+      "nondefault_host_parameters": 0,
+      "initialized_effect_checks": 45,
+      "uninitialized_effect_frames": [],
+      "passed": true
+    },
+    "E_Swamp_3": {
+      "compared_frames": 1200,
+      "start_events": 18,
+      "missing_start_events": [],
+      "covered_kinds": [
+        1,
+        208,
+        212,
+        227,
+        241,
+        242,
+        246
+      ],
+      "missing_kinds": [],
+      "bad_effect_confirmations": 0,
+      "emitter_position_updates": 557,
+      "camera_samples": 80,
+      "camera_mismatches": 0,
+      "fighter_test_passed": true,
+      "hazard_mismatch_frames": [],
+      "parameter_checks": 585,
+      "parameter_mismatch_frames": [],
+      "nondefault_host_parameters": 0,
+      "initialized_effect_checks": 28,
+      "uninitialized_effect_frames": [],
+      "passed": true
+    }
+  },
+  "cameras": {
+    "E_Dead_1": {
+      "frames": 1201,
+      "mismatch_frames": [],
+      "late_correction_frames": [],
+      "distinct_camera_transforms": 999,
+      "passed": true
+    },
+    "E_Desert_2": {
+      "frames": 1202,
+      "mismatch_frames": [],
+      "late_correction_frames": [],
+      "distinct_camera_transforms": 1071,
+      "passed": true
+    },
+    "E_Ethereal_2": {
+      "frames": 1208,
+      "mismatch_frames": [],
+      "late_correction_frames": [],
+      "distinct_camera_transforms": 1028,
+      "passed": true
+    },
+    "E_Glacier_1": {
+      "frames": 1208,
+      "mismatch_frames": [],
+      "late_correction_frames": [],
+      "distinct_camera_transforms": 783,
+      "passed": true
+    },
+    "E_Lava_2": {
+      "frames": 1204,
+      "mismatch_frames": [],
+      "late_correction_frames": [],
+      "distinct_camera_transforms": 969,
+      "passed": true
+    },
+    "E_Mountain_1": {
+      "frames": 1206,
+      "mismatch_frames": [],
+      "late_correction_frames": [],
+      "distinct_camera_transforms": 898,
+      "passed": true
+    },
+    "E_Plains_3": {
+      "frames": 1209,
+      "mismatch_frames": [],
+      "late_correction_frames": [],
+      "distinct_camera_transforms": 928,
+      "passed": true
+    },
+    "E_Sea_2": {
+      "frames": 1201,
+      "mismatch_frames": [],
+      "late_correction_frames": [],
+      "distinct_camera_transforms": 808,
+      "passed": true
+    },
+    "E_Swamp_3": {
+      "frames": 1203,
+      "mismatch_frames": [],
+      "late_correction_frames": [],
+      "distinct_camera_transforms": 841,
+      "passed": true
+    }
+  },
+  "protocol_initial": [
+    {
+      "test": "combat-pose",
+      "players": 4,
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "board-outline",
+      "players": 4,
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "intro-human",
+      "players": 4,
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "intro-mixed",
+      "players": 4,
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "intro-ai",
+      "players": 4,
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "combat-pause-filter",
+      "players": 4,
+      "exit_codes": [
+        42,
+        81,
+        81,
+        81
+      ],
+      "passed": false
+    },
+    {
+      "test": "pause-ui",
+      "players": 3,
+      "exit_codes": [
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "client-end-turn",
+      "players": 2,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "client-end-turn",
+      "players": 3,
+      "exit_codes": [
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "paused-census",
+      "players": 2,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "slow-combat-load",
+      "players": 2,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "slow-board-load",
+      "players": 2,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "auxiliary-skew",
+      "players": 2,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "auxiliary-persistent",
+      "players": 2,
+      "exit_codes": [
+        0,
+        81
+      ],
+      "passed": true
+    },
+    {
+      "test": "auxiliary-primary",
+      "players": 2,
+      "exit_codes": [
+        0,
+        81
+      ],
+      "passed": true
+    },
+    {
+      "test": "invalid-board-phase",
+      "players": 2,
+      "exit_codes": [
+        0,
+        81
+      ],
+      "passed": true
+    },
+    {
+      "test": "invalid-board-phase",
+      "players": 4,
+      "exit_codes": [
+        0,
+        81,
+        81,
+        81
+      ],
+      "passed": true
+    },
+    {
+      "test": "residual-board-load",
+      "players": 2,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "residual-board-load",
+      "players": 4,
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "host-first-board-load",
+      "players": 2,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "host-first-board-load",
+      "players": 4,
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "early-board-load",
+      "players": 2,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "early-board-load",
+      "players": 4,
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "host-first-combat-load",
+      "players": 2,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "host-first-combat-load",
+      "players": 4,
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "long-combat-result",
+      "players": 2,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "early-combat-load",
+      "players": 2,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "early-combat-load",
+      "players": 4,
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "board-move-batch",
+      "players": 2,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "board-move-batch",
+      "players": 4,
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "terminal-ai",
+      "players": 2,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "terminal-lifecycle",
+      "players": 2,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "terminal-lifecycle",
+      "players": 4,
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "final-check-client",
+      "players": 2,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "final-check-host",
+      "players": 2,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "final-check-all",
+      "players": 4,
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "pause-filter",
+      "players": 3,
+      "exit_codes": [
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "agreement",
+      "players": 2,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "agreement",
+      "players": 3,
+      "exit_codes": [
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "agreement",
+      "players": 4,
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "state-mismatch",
+      "players": 4,
+      "exit_codes": [
+        81,
+        81,
+        81,
+        81
+      ],
+      "passed": true
+    },
+    {
+      "test": "disconnect",
+      "players": 3,
+      "exit_codes": [
+        0,
+        0,
+        17
+      ],
+      "passed": true
+    },
+    {
+      "test": "silent-disconnect",
+      "players": 3,
+      "exit_codes": [
+        0,
+        0,
+        17
+      ],
+      "passed": true
+    },
+    {
+      "test": "host-leaves",
+      "players": 3,
+      "exit_codes": [
+        17,
+        81,
+        81
+      ],
+      "passed": true
+    },
+    {
+      "test": "wrong-build",
+      "players": 3,
+      "exit_codes": [
+        81,
+        81,
+        81
+      ],
+      "passed": true
+    },
+    {
+      "test": "delayed-start",
+      "players": 3,
+      "exit_codes": [
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "test": "missing-startup",
+      "players": 4,
+      "exit_codes": [
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    }
+  ],
+  "protocol_pause_corrected": [
+    {
+      "test": "combat-pause-filter",
+      "players": 4,
+      "exit_codes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    }
+  ],
+  "pacing_95": {
+    "encrypted_steam_proxy": true,
+    "simulated_rtt_ms": 95.0,
+    "seconds": 15.004904700000225,
+    "frames": 901,
+    "simulation_fps": 60.04703248798285,
+    "failed": false,
+    "input_latency_ms": {
+      "host_view": {
+        "host": 0.017,
+        "guest": 84.179,
+        "samples": 900
+      },
+      "client_view": {
+        "host": 114.071,
+        "guest": 198.233,
+        "samples": 900
+      }
+    },
+    "legacy_buffered": false,
+    "legacy_pacing": false,
+    "last_latency_window": {
+      "p0": {
+        "host": 0.0,
+        "guest": 86.25,
+        "fps": 59.055
+      },
+      "p1": {
+        "host": 114.583,
+        "guest": 200.833,
+        "fps": 60.0
+      }
+    }
+  },
+  "pacing_200": {
+    "encrypted_steam_proxy": true,
+    "simulated_rtt_ms": 200.0,
+    "seconds": 15.009463100000175,
+    "frames": 901,
+    "simulation_fps": 60.028796099974386,
+    "failed": false,
+    "input_latency_ms": {
+      "host_view": {
+        "host": 0.071,
+        "guest": 159.961,
+        "samples": 900
+      },
+      "client_view": {
+        "host": 182.769,
+        "guest": 342.659,
+        "samples": 900
+      }
+    },
+    "legacy_buffered": false,
+    "legacy_pacing": false,
+    "last_latency_window": {
+      "p0": {
+        "host": 0.0,
+        "guest": 162.033,
+        "fps": 60.0
+      },
+      "p1": {
+        "host": 181.233,
+        "guest": 343.267,
+        "fps": 60.0
+      }
+    }
+  },
+  "work_budget": {
+    "encrypted_steam_proxy": true,
+    "simulated_rtt_ms": 95.0,
+    "seconds": 10.005448900000374,
+    "frames": 478,
+    "simulation_fps": 47.77396844233367,
+    "failed": false,
+    "input_latency_ms": {
+      "host_view": {
+        "host": 0.0,
+        "guest": 68.223,
+        "samples": 480
+      },
+      "client_view": {
+        "host": 117.373,
+        "guest": 185.596,
+        "samples": 480
+      }
+    },
+    "legacy_buffered": false,
+    "legacy_pacing": false,
+    "last_latency_window": {
+      "p0": {
+        "host": 0.0,
+        "guest": 66.417,
+        "fps": 48.0
+      },
+      "p1": {
+        "host": 125.017,
+        "guest": 191.433,
+        "fps": 48.0
+      }
+    }
+  },
+  "ai_board": {
+    "passed": true,
+    "board_rows": 1458,
+    "board_mismatches": 0,
+    "ai_sounds": {
+      "host": {
+        "001E62BE:00001628": 2,
+        "001E617C:0000164C": 46,
+        "002971C6:00001358": 10,
+        "00291ED4:00001964": 1,
+        "001C48AE:00DBEAD0": 1,
+        "001C48AE:00DABAC0": 1,
+        "001C48AE:00DABE80": 1,
+        "001C48AE:00DA99E0": 1,
+        "001C48AE:00DA3320": 1,
+        "00291F81:00001A84": 1,
+        "00291ED4:00001988": 1,
+        "001C48AE:00E03B70": 1,
+        "001C48AE:00E03A20": 1,
+        "001C48AE:00E03DB0": 1,
+        "001C48AE:00E03C70": 1,
+        "00291F81:00001AA8": 1
+      },
+      "join": {
+        "001E62BE:00001628": 2,
+        "001E617C:0000164C": 46,
+        "002971C6:00001358": 7,
+        "001C48AE:00DA3320": 1,
+        "00291ED4:00001988": 1,
+        "001C48AE:00E03B70": 1,
+        "001C48AE:00E03A20": 1,
+        "001C48AE:00E03DB0": 1,
+        "001C48AE:00E03C70": 1,
+        "00291F81:00001AA8": 1
+      }
+    },
+    "confirmed_events": {
+      "host": [
+        [
+          "703",
+          "0",
+          "00001358",
+          "0"
+        ],
+        [
+          "706",
+          "0",
+          "00001964",
+          "0"
+        ],
+        [
+          "733",
+          "0",
+          "00001358",
+          "0"
+        ],
+        [
+          "746",
+          "0",
+          "00001358",
+          "0"
+        ],
+        [
+          "760",
+          "0",
+          "00001358",
+          "0"
+        ],
+        [
+          "800",
+          "0",
+          "00001A84",
+          "0"
+        ],
+        [
+          "807",
+          "0",
+          "00001358",
+          "0"
+        ],
+        [
+          "865",
+          "0",
+          "00001358",
+          "0"
+        ],
+        [
+          "866",
+          "0",
+          "00001358",
+          "0"
+        ],
+        [
+          "870",
+          "0",
+          "00001358",
+          "0"
+        ],
+        [
+          "874",
+          "0",
+          "00001988",
+          "0"
+        ],
+        [
+          "901",
+          "0",
+          "00001358",
+          "0"
+        ],
+        [
+          "913",
+          "0",
+          "00001358",
+          "0"
+        ],
+        [
+          "950",
+          "0",
+          "00001AA8",
+          "0"
+        ],
+        [
+          "957",
+          "0",
+          "00001358",
+          "0"
+        ]
+      ],
+      "join": [
+        [
+          "703",
+          "0",
+          "00001358",
+          "0"
+        ],
+        [
+          "706",
+          "0",
+          "00001964",
+          "0"
+        ],
+        [
+          "733",
+          "0",
+          "00001358",
+          "0"
+        ],
+        [
+          "746",
+          "0",
+          "00001358",
+          "0"
+        ],
+        [
+          "760",
+          "0",
+          "00001358",
+          "0"
+        ],
+        [
+          "800",
+          "0",
+          "00001A84",
+          "0"
+        ],
+        [
+          "807",
+          "0",
+          "00001358",
+          "0"
+        ],
+        [
+          "865",
+          "0",
+          "00001358",
+          "0"
+        ],
+        [
+          "866",
+          "0",
+          "00001358",
+          "0"
+        ],
+        [
+          "870",
+          "0",
+          "00001358",
+          "0"
+        ],
+        [
+          "874",
+          "0",
+          "00001988",
+          "0"
+        ],
+        [
+          "901",
+          "0",
+          "00001358",
+          "0"
+        ],
+        [
+          "913",
+          "0",
+          "00001358",
+          "0"
+        ],
+        [
+          "950",
+          "0",
+          "00001AA8",
+          "0"
+        ],
+        [
+          "957",
+          "0",
+          "00001358",
+          "0"
+        ]
+      ]
+    },
+    "camera_draw_frames": 1460,
+    "camera_draw_mismatches": []
+  },
+  "parameter_fixture": {
+    "compared_frames": 1200,
+    "start_events": 28,
+    "missing_start_events": [],
+    "covered_kinds": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      12,
+      13,
+      236,
+      237
+    ],
+    "missing_kinds": [],
+    "bad_effect_confirmations": 0,
+    "emitter_position_updates": 1492,
+    "camera_samples": 80,
+    "camera_mismatches": 0,
+    "fighter_test_passed": true,
+    "hazard_mismatch_frames": [],
+    "parameter_checks": 1539,
+    "parameter_mismatch_frames": [],
+    "nondefault_host_parameters": 23,
+    "initialized_effect_checks": 47,
+    "uninitialized_effect_frames": [],
+    "passed": true
+  },
+  "transition": {
+    "lobby_handshake": true,
+    "game_connected": true,
+    "map_index": 0,
+    "players": 4,
+    "factions": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "both_players_input": true,
+    "same_persistent_window": true,
+    "immediate_client_selection_range": false,
+    "host": {
+      "crash": false,
+      "network_failure": false,
+      "relaunches": 3,
+      "window_roots": 1
+    },
+    "join": {
+      "crash": false,
+      "network_failure": false,
+      "relaunches": 3,
+      "window_roots": 1
+    },
+    "bot_factions_agreed": true,
+    "combat_fighters_pause_verified": true,
+    "active_client_pause_verified": false,
+    "client_turn_menu_verified": false,
+    "configured_bot_difficulty": 2,
+    "humans": 2,
+    "host_only_pause_verified": false,
+    "pause_cycles": 0,
+    "pause_menu_rendered_by_peer": {},
+    "recovered_to_title": false,
+    "restart_same_instances": false,
+    "destroy_host_kept_menu": false,
+    "spectator_left_battle_loading": false,
+    "host_address": "127.0.0.1",
+    "collision_creature": -1,
+    "dropped_during_loading": false,
+    "early_join": false,
+    "pause_save_hidden_verified": false,
+    "client_minimized_seconds": 0,
+    "passed": true,
+    "join_host_controls_hidden": true,
+    "encrypted_steam_loopback_proxy": true,
+    "returned_to_board": true,
+    "post_return_board_frames": 161,
+    "post_return_board_mismatches": 0,
+    "collision_reload": true,
+    "shared_combat_entry": true,
+    "early_arrival_corrected": true
+  },
+  "installed": [
+    {
+      "path": "C:\\Users\\steve\\Documents\\Wrath Unleashed\\Wrath Unleashed.exe",
+      "sha256": "ab06c4fc1dafbb13278cd19a6eb89086cdba42162c0e6a231ccc2b9fdf1e7cb2"
+    },
+    {
+      "path": "F:\\Decomp Recomp Projects\\Wrath Unleashed Project\\Wrath Unleashed\\Wrath Unleashed.exe",
+      "sha256": "ab06c4fc1dafbb13278cd19a6eb89086cdba42162c0e6a231ccc2b9fdf1e7cb2"
+    }
+  ]
+}

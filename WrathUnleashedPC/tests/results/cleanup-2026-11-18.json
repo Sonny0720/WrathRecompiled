@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-18",
+  "records": [
+    {
+      "path": "F:\\Decomp Recomp Projects\\Wrath Unleashed Project\\WrathUnleashedPC\\diagnostics",
+      "files": 5140,
+      "logical_bytes": 86947016808.0,
+      "removed": true
+    },
+    {
+      "path": "F:\\Decomp Recomp Projects\\Wrath Unleashed Project\\WrathUnleashedPC\\build",
+      "files": 429,
+      "logical_bytes": 359015426.0,
+      "removed": true
+    },
+    {
+      "path": "F:\\Decomp Recomp Projects\\Wrath Unleashed Project\\WrathUnleashedPC\\tools\\__pycache__",
+      "files": 3,
+      "logical_bytes": 39354.0,
+      "removed": true
+    },
+    {
+      "path": "F:\\Decomp Recomp Projects\\Wrath Unleashed Project\\WrathUnleashedPC\\xbox_kernel.log",
+      "files": 1,
+      "logical_bytes": 16328.0,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\steve\\Documents\\Wrath Unleashed\\Logs",
+      "files": 2,
+      "logical_bytes": 3034906.0,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\steve\\Downloads\\last-run.log",
+      "files": 1,
+      "logical_bytes": 1868323.0,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\steve\\Downloads\\last-run (1).log",
+      "files": 1,
+      "logical_bytes": 2015754.0,
+      "removed": true
+    }
+  ],
+  "protected_files_verified": true,
+  "save_inventory_unchanged": true,
+  "free_before": {
+    "F": 594548809728,
+    "C": 205059141632
+  },
+  "free_after": {
+    "F": 597971734528,
+    "C": 205066043392
+  },
+  "free_space_increase_bytes": 3429826560
+}
